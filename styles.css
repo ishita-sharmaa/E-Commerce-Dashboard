@@ -143,12 +143,6 @@ main {
   width: 30px;
   transition: 0.2s;
 }
-#jan { height: 120px; }
-#feb { height: 150px; }
-#mar { height: 210px; }
-#apr { height: 180px; }
-#may { height: 240px; }
-#jun { height: 300px; }
 .month:hover {
   border: 2px solid #2e5885;
   background-color: #2e5885;
@@ -185,7 +179,6 @@ main {
   border-radius: 50%;
   width: 280px;
   height: 280px;
-  background: conic-gradient(#2e5885 0% 70%, #b5cce3 70% 100%);
 }
 #Pie_Legend {
   display: flex;
@@ -207,8 +200,6 @@ main {
   display: inline-block;
   flex-shrink: 0;
 }
-#dot_online { background-color: #2e5885; }
-#dot_offline { background-color: #b5cce3; }
 .order_summary {
   background-color: #eeeeee;
   border: 2px solid #eeeeee;
@@ -216,7 +207,7 @@ main {
 }
 #all_orders {
   width: 600px;
-  height: 300px;
+  min-height: 300px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -303,8 +294,25 @@ main {
 .item_bar {
   height: 24px;
 }
-#jeans_bar { background-color: #6a759b; width: 90%; border: 2px solid #6a759b; }
-#jacket_bar { background-color: #21273d; width: 85%; border: 2px solid #21273d; }
-#sunglasses_bar { background-color: #1839ad; width: 70%; border: 2px solid #1839ad; }
-#bandana_bar { background-color: #111e4b; width: 65%; border: 2px solid #111e4b; }
-#sandals_bar { background-color: #3b4772; width: 60%; border: 2px solid #3b4772; }
+#status_filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.filter_btn {
+  padding: 4px 12px;
+  border: 1px solid #2e5885;
+  border-radius: 20px;
+  background: transparent;
+  color: #2e5885;
+  cursor: pointer;
+}
+.filter_btn.active {
+  background: #2e5885;
+  color: #eeeeee;
+}
+.empty_msg {
+  color: #2e5885;
+  font-family: Arial, sans-serif;
+  padding: 12px 0;
+}
