@@ -378,8 +378,9 @@ main {
     width: 100%;
   }
 
-  #Bar_Graph {
-    height: 350px;
+    #Bar_Graph {
+    height: auto;
+    padding: 10px 0;
   }
   #Monthly_Sales_Overview,
   #heading_order_summary,
