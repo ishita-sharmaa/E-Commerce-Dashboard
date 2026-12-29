@@ -365,3 +365,63 @@ main {
     width: 100%;
   }
 }
+@media (max-width: 768px) {
+  #main_section {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #Bar_Graph,
+  #Pie_Chart_Container,
+  #all_orders,
+  #top_sold_items {
+    width: 100%;
+  }
+
+  #Bar_Graph {
+    height: 350px;
+  }
+  #Monthly_Sales_Overview,
+  #heading_order_summary,
+  #heading_top_sold_items {
+    font-size: 20px;
+  }
+  .month {
+    width: 22px;
+  }
+  .month_label {
+    width: auto;
+    font-size: 10px;
+  }
+
+  #Pie_Chart_Container {
+    height: auto;
+    padding: 20px 0;
+  }
+  #Pie_Chart {
+    width: 220px;
+    height: 220px;
+  }
+
+  #all_orders {
+    padding: 0 12px 12px;
+  }
+  #status_filters {
+    flex-wrap: wrap;
+  }
+  #headings_table,
+  .table_contents {
+    font-size: 12px;
+  }
+  .table_contents {
+    height: auto;
+    min-height: 35px;
+  }
+
+  #top_sold_items {
+    height: auto;
+    gap: 6px;
+    padding: 5px 12px 15px;
+  }
+}
+
